@@ -1,0 +1,7 @@
+# 忽略所有 C++ 编译出来的可执行文件 (假设在 Linux/WSL 下无后缀)
+trajectory
+buffer_node
+filter_node
+urdf_tree_BFSandDFS
+# 忽略临时数据文件
+*.csv
